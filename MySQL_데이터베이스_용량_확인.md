@@ -1,6 +1,12 @@
 1.1 쿼리
 ```sql
-mysql> SELECT table_schema, SUM((data_length+index_length)/1024/1024) MB FROM information_schema.tables GROUP BY 1;
+mysql> 
+SELECT 
+  table_schema, 
+  SUM((data_length+index_length)/1024/1024) MB 
+FROM 
+  information_schema.tables 
+GROUP BY 1;
 +--------------------+---------------+
 | table_schema       | MB            |
 +--------------------+---------------+
